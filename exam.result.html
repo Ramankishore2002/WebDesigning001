@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+
+<script>
+    function uToFloat(s) {
+        var n = parseFloat(s);
+        n = isNaN(n) ? 0 : n
+        return n;
+    }
+
+
+    function btnFind_onclick() {
+
+        let tot = 0, avg = 0, res = 0;
+
+        var m1 = uToFloat(numm1.value);
+        var m2 = uToFloat(numm2.value);
+
+
+        tot = m1 + m2;
+        numtot.value = tot;
+
+        avg = tot / 2;
+        numavg.value = avg;
+
+        res = (m1 > 34.9 && m2 > 34.9) ? "pass" : "Fail";
+        tbxres.value = res;
+
+    }
+</script>
+
+
+<h1 style="text-decoration: underline;">EXAM RESULT</h1>
+
+<table border="1">
+
+    <tr>
+        <td>Roll No</td>
+        <td><input type="number" id="numrno" placeholder="00"></td>
+    </tr>
+
+    <tr>
+        <td>Student Name</td>
+        <td><input type="text" id="tbxsname" placeholder="Unknow"></td>
+    </tr>
+
+    <tr>
+        <td>Mark-1</td>
+        <td><input type="number" id="numm1" placeholder="0.0" step="any"></td>
+    </tr>
+
+    <tr>
+        <td>Mark-2</td>
+        <td><input type="number" id="numm2" placeholder="0.0" step="any"></td>
+    </tr>
+
+    <tr>
+        <td>Total</td>
+        <td><input type="number" id="numtot" placeholder="0.0" step="any" readonly="readonly"></td>
+    </tr>
+
+    <tr>
+        <td>Average</td>
+        <td><input type="number" id="numavg" placeholder="0.0" step="any" readonly="readonly"></td>
+    </tr>
+
+    <tr>
+        <td>Result</td>
+        <td><input type="text" id="tbxres" placeholder="-----" step="any" readonly="readonly"></td>
+    </tr>
+
+    <tr>
+        <td><input type="button" value="Cancel" onclick="location.href='p001er.html'"></td>
+        <td><input type="button" value="Find" onclick="btnFind_onclick()"></td>
+    </tr>
+
+</table>
